@@ -93,6 +93,66 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da bar a psi",
+      "da": "bar",
+      "a": "psi",
+      "valori": [
+        1,
+        1.5,
+        2,
+        2.2,
+        2.5,
+        3,
+        3.5,
+        4,
+        5,
+        10
+      ]
+    },
+    {
+      "titolo": "Da psi a bar",
+      "da": "psi",
+      "a": "bar",
+      "valori": [
+        10,
+        20,
+        28,
+        30,
+        32,
+        35,
+        40,
+        50,
+        100
+      ]
+    },
+    {
+      "titolo": "Da ettopascal a millimetri di mercurio",
+      "da": "hPa",
+      "a": "mmHg",
+      "valori": [
+        980,
+        1000,
+        1013.25,
+        1020,
+        1030
+      ]
+    },
+    {
+      "titolo": "Da millimetri di mercurio a kilopascal",
+      "da": "mmHg",
+      "a": "kPa",
+      "valori": [
+        60,
+        80,
+        100,
+        120,
+        140,
+        760
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Pascal, bar, atmosfere, mmHg e psi",
     "corpo": [

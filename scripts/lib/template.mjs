@@ -414,7 +414,7 @@ function jsonLdFor(cfg, site) {
 
 /* ================= PAGINA TOOL ================= */
 
-export function renderToolPage(cfg, site, toolsBySlug, ver) {
+export function renderToolPage(cfg, site, toolsBySlug, ver, tabelle = null) {
   const tool = cfg.tool;
   const isGenerator = tool.kind === "generator";
   const updated = fmtUpdated(cfg.updated);
@@ -556,6 +556,20 @@ export function renderToolPage(cfg, site, toolsBySlug, ver) {
       </ol>
     </div>
   </section>`);
+  if (tabelle && tabelle.length) {
+    sections.push(`<section class="section">
+    <div class="wrap">
+      ${secHead(++n, "Tabelle di conversione")}
+      <div class="conv-grid">
+        ${tabelle
+          .map((t) => `<figure class="conv-tab"><figcaption>${esc(t.titolo)}</figcaption><table><thead><tr>${t.intestazioni
+            .map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${t.righe
+            .map((r) => `<tr><td>${esc(r[0])}</td><td>${esc(r[1])}</td></tr>`).join("")}</tbody></table></figure>`)
+          .join("\n        ")}
+      </div>
+    </div>
+  </section>`);
+  }
   sections.push(`<section class="section">
     <div class="wrap">
       ${secHead(++n, cfg.spiegazione.titolo)}

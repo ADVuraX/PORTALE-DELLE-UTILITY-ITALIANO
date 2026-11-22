@@ -69,6 +69,66 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da gradi Celsius a Fahrenheit",
+      "da": "C",
+      "a": "F",
+      "valori": [
+        -40,
+        -20,
+        -10,
+        0,
+        10,
+        20,
+        25,
+        30,
+        35,
+        36.5,
+        37,
+        38,
+        39,
+        40,
+        100,
+        180,
+        200,
+        250
+      ]
+    },
+    {
+      "titolo": "Da gradi Fahrenheit a Celsius",
+      "da": "F",
+      "a": "C",
+      "valori": [
+        0,
+        32,
+        50,
+        68,
+        77,
+        86,
+        98.6,
+        100,
+        212,
+        350,
+        400,
+        450
+      ]
+    },
+    {
+      "titolo": "Da gradi Celsius a kelvin",
+      "da": "C",
+      "a": "K",
+      "valori": [
+        -273.15,
+        -100,
+        0,
+        20,
+        25,
+        37,
+        100
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Celsius, Fahrenheit e kelvin: perché non basta un fattore",
     "corpo": [

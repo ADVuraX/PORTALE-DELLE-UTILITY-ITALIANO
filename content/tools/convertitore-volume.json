@@ -101,6 +101,61 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da litri a galloni USA",
+      "da": "l",
+      "a": "galus",
+      "valori": [
+        1,
+        4,
+        5,
+        10,
+        20,
+        50,
+        100
+      ]
+    },
+    {
+      "titolo": "Da galloni USA a litri",
+      "da": "galus",
+      "a": "l",
+      "valori": [
+        1,
+        2,
+        5,
+        10,
+        50,
+        100
+      ]
+    },
+    {
+      "titolo": "Da galloni UK a litri",
+      "da": "galuk",
+      "a": "l",
+      "valori": [
+        1,
+        2,
+        5,
+        10,
+        50
+      ]
+    },
+    {
+      "titolo": "Da once fluide USA a millilitri",
+      "da": "flozus",
+      "a": "ml",
+      "valori": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        16,
+        32
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Litri, metri cubi e galloni: le corrispondenze",
     "corpo": [

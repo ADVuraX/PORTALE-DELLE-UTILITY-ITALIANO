@@ -105,6 +105,60 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da metri quadri a piedi quadrati",
+      "da": "m2",
+      "a": "ft2",
+      "valori": [
+        1,
+        10,
+        50,
+        80,
+        100,
+        150,
+        1000
+      ]
+    },
+    {
+      "titolo": "Da piedi quadrati a metri quadri",
+      "da": "ft2",
+      "a": "m2",
+      "valori": [
+        100,
+        500,
+        800,
+        1000,
+        1500,
+        2000
+      ]
+    },
+    {
+      "titolo": "Da ettari ad acri",
+      "da": "ha",
+      "a": "ac",
+      "valori": [
+        0.5,
+        1,
+        2,
+        5,
+        10,
+        100
+      ]
+    },
+    {
+      "titolo": "Da ettari a metri quadri",
+      "da": "ha",
+      "a": "m2",
+      "valori": [
+        0.1,
+        0.5,
+        1,
+        2,
+        10
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Superfici: dalla visura catastale ai piedi quadrati",
     "corpo": [

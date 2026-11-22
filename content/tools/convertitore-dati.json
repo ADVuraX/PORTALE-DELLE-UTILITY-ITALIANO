@@ -97,6 +97,57 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da GB (decimali) a GiB (binari)",
+      "da": "GB",
+      "a": "GiB",
+      "valori": [
+        1,
+        16,
+        32,
+        64,
+        128,
+        256,
+        500,
+        1000
+      ]
+    },
+    {
+      "titolo": "Da TB (decimali) a GiB (binari)",
+      "da": "TB",
+      "a": "GiB",
+      "valori": [
+        0.5,
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "titolo": "Da MiB (binari) a MB (decimali)",
+      "da": "MiB",
+      "a": "MB",
+      "valori": [
+        1,
+        100,
+        512,
+        1024
+      ]
+    },
+    {
+      "titolo": "Da byte a bit",
+      "da": "B",
+      "a": "bit",
+      "valori": [
+        1,
+        8,
+        1024,
+        1000000
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Kilobyte e kibibyte: due serie di multipli",
     "corpo": [

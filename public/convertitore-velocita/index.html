@@ -24,7 +24,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=e48ebb8c">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Velocità – km/h, m/s, mph e Nodi","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-velocita/","description":"Converti chilometri orari, metri al secondo, miglia orarie, nodi, piedi al secondo e numero di Mach, con il fattore di conversione.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come si passa da km/h a m/s?","acceptedAnswer":{"@type":"Answer","text":"Si divide per 3,6: 90 km/h sono 25 m/s. Per il passaggio inverso si moltiplica per 3,6. Il numero viene da 3.600 secondi in un'ora diviso 1.000 metri in un chilometro."}},{"@type":"Question","name":"Quanto vale un nodo in km/h?","acceptedAnswer":{"@type":"Answer","text":"1,852 km/h esatti, perché un nodo è un miglio nautico all'ora e il miglio nautico misura 1.852 metri. 10 nodi sono 18,52 km/h."}},{"@type":"Question","name":"Mach 1 è sempre la stessa velocità?","acceptedAnswer":{"@type":"Answer","text":"No. È la velocità del suono, che cambia con la temperatura dell'aria: più fa freddo, più è bassa. Il convertitore usa il valore dell'atmosfera standard al livello del mare, 340,29 m/s; in quota Mach 1 corrisponde a una velocità minore."}},{"@type":"Question","name":"Quante miglia orarie sono 130 km/h?","acceptedAnswer":{"@type":"Answer","text":"Circa 80,8 mph. Un miglio orario vale 1,609344 km/h, quindi 130 / 1,609344 ≈ 80,78."}}]}</script>
@@ -115,7 +115,18 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Chilometri orari, nodi e Mach</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Tabelle di conversione</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="conv-grid">
+        <figure class="conv-tab"><figcaption>Da km/h a miglia orarie</figcaption><table><thead><tr><th scope="col">Chilometri orari (km/h)</th><th scope="col">Miglia orarie (mph)</th></tr></thead><tbody><tr><td>30 km/h</td><td>18,641136 mph</td></tr><tr><td>50 km/h</td><td>31,06856 mph</td></tr><tr><td>70 km/h</td><td>43,495983 mph</td></tr><tr><td>90 km/h</td><td>55,923407 mph</td></tr><tr><td>100 km/h</td><td>62,137119 mph</td></tr><tr><td>110 km/h</td><td>68,350831 mph</td></tr><tr><td>130 km/h</td><td>80,778255 mph</td></tr><tr><td>200 km/h</td><td>124,274238 mph</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da miglia orarie a km/h</figcaption><table><thead><tr><th scope="col">Miglia orarie (mph)</th><th scope="col">Chilometri orari (km/h)</th></tr></thead><tbody><tr><td>20 mph</td><td>32,18688 km/h</td></tr><tr><td>30 mph</td><td>48,28032 km/h</td></tr><tr><td>50 mph</td><td>80,4672 km/h</td></tr><tr><td>60 mph</td><td>96,56064 km/h</td></tr><tr><td>70 mph</td><td>112,65408 km/h</td></tr><tr><td>100 mph</td><td>160,9344 km/h</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da nodi a km/h</figcaption><table><thead><tr><th scope="col">Nodo (kn)</th><th scope="col">Chilometri orari (km/h)</th></tr></thead><tbody><tr><td>1 kn</td><td>1,852 km/h</td></tr><tr><td>5 kn</td><td>9,26 km/h</td></tr><tr><td>10 kn</td><td>18,52 km/h</td></tr><tr><td>20 kn</td><td>37,04 km/h</td></tr><tr><td>30 kn</td><td>55,56 km/h</td></tr><tr><td>50 kn</td><td>92,6 km/h</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da metri al secondo a km/h</figcaption><table><thead><tr><th scope="col">Metri al secondo (m/s)</th><th scope="col">Chilometri orari (km/h)</th></tr></thead><tbody><tr><td>1 m/s</td><td>3,6 km/h</td></tr><tr><td>5 m/s</td><td>18 km/h</td></tr><tr><td>10 m/s</td><td>36 km/h</td></tr><tr><td>20 m/s</td><td>72 km/h</td></tr><tr><td>30 m/s</td><td>108 km/h</td></tr><tr><td>100 m/s</td><td>360 km/h</td></tr><tr><td>340 m/s</td><td>1224 km/h</td></tr></tbody></table></figure>
+      </div>
+    </div>
+  </section>
+<section class="section">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Chilometri orari, nodi e Mach</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="prose"><p>Il metro al secondo è l'unità di velocità del Sistema Internazionale. Un chilometro orario vale 1/3,6 metri al secondo, perché un chilometro ha 1.000 metri e un'ora 3.600 secondi: per passare da km/h a m/s si divide per 3,6. Il limite di 130 km/h fissato dal Codice della strada per le autostrade corrisponde a circa 36,1 metri al secondo, e a circa 80,8 miglia orarie.</p>
 <p>Il miglio orario vale 1,609344 km/h, perché il miglio terrestre è 1.609,344 metri. Il nodo, usato in navigazione, è un miglio nautico all'ora: 1.852 metri all'ora, cioè 1,852 km/h esatti. Una barca che procede a 20 nodi va a poco più di 37 km/h.</p>
 <p>Il numero di Mach non è una velocità fissa: è il rapporto fra una velocità e quella del suono, che dipende dalla temperatura dell'aria. Il convertitore usa 340,29 metri al secondo, la velocità del suono al livello del mare nell'atmosfera standard, a 15 °C: Mach 1 corrisponde così a circa 1.225 km/h. In quota l'aria è più fredda, il suono è più lento e anche Mach 1 corrisponde a meno chilometri orari.</p></div>
@@ -123,7 +134,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="faq">
       <details open><summary>Come si passa da km/h a m/s?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Si divide per 3,6: 90 km/h sono 25 m/s. Per il passaggio inverso si moltiplica per 3,6. Il numero viene da 3.600 secondi in un'ora diviso 1.000 metri in un chilometro.</p></div></details>
       <details><summary>Quanto vale un nodo in km/h?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>1,852 km/h esatti, perché un nodo è un miglio nautico all'ora e il miglio nautico misura 1.852 metri. 10 nodi sono 18,52 km/h.</p></div></details>
@@ -134,7 +145,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <ul class="rel-list">
         <li><a class="rel" href="/convertitore-lunghezza/"><span class="re">Convertitori</span><span class="rn">Lunghezza</span></a></li>
         <li><a class="rel" href="/convertitore-tempo/"><span class="re">Convertitori</span><span class="rn">Tempo</span></a></li>
@@ -145,7 +156,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="fonti">
         <div class="fonti-head">
           <h3>Riferimenti usati nel calcolo</h3>
@@ -176,6 +187,6 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 
 <script src="/assets/js/runtime.js?v=25ca2aed"></script>
 
-<script src="/assets/js/calculators/convertitore-unita.js?v=3bddd0fc"></script>
+<script src="/assets/js/calculators/convertitore-unita.js?v=e2e81d06"></script>
 </body>
 </html>

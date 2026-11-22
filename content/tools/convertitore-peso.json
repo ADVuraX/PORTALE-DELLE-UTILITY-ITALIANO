@@ -93,6 +93,68 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da chilogrammi a libbre",
+      "da": "kg",
+      "a": "lb",
+      "valori": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50,
+        60,
+        70,
+        80,
+        90,
+        100
+      ]
+    },
+    {
+      "titolo": "Da libbre a chilogrammi",
+      "da": "lb",
+      "a": "kg",
+      "valori": [
+        1,
+        2,
+        5,
+        10,
+        50,
+        100,
+        150,
+        200,
+        250
+      ]
+    },
+    {
+      "titolo": "Da once a grammi",
+      "da": "oz",
+      "a": "g",
+      "valori": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        16
+      ]
+    },
+    {
+      "titolo": "Da grammi a once",
+      "da": "g",
+      "a": "oz",
+      "valori": [
+        10,
+        50,
+        100,
+        250,
+        500,
+        1000
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Chilogrammi, libbre e once: come si convertono",
     "corpo": [

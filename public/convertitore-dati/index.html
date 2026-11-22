@@ -24,7 +24,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=e48ebb8c">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Dati – Byte, MB, GB e Gibibyte","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-dati/","description":"Converti bit, byte, KB, MB, GB, TB decimali e KiB, MiB, GiB, TiB binari, e capisci la differenza fra 1000 e 1024 byte.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Che differenza c'è fra GB e GiB?","acceptedAnswer":{"@type":"Answer","text":"Un GB (gigabyte) è un miliardo di byte, potenza di 10. Un GiB (gibibyte) è 2³⁰ byte, cioè 1.073.741.824: circa il 7,4% in più. La IEC ha introdotto i simboli binari proprio per distinguere le due misure, che in passato si scrivevano entrambe «GB»."}},{"@type":"Question","name":"Perché un disco da 1 TB mostra circa 931 GB?","acceptedAnswer":{"@type":"Answer","text":"Perché il produttore conta in potenze di 10 (1 TB = 10¹² byte), mentre il sistema operativo conta in potenze di 2 e usa comunque il simbolo GB. 10¹² byte divisi per 1.073.741.824 danno 931,32: sono «GiB», anche se scritti GB. Lo spazio non manca, è misurato con un'altra unità."}},{"@type":"Question","name":"Quanti byte ci sono in un megabit?","acceptedAnswer":{"@type":"Answer","text":"125.000 byte. Un megabit è un milione di bit e un byte ne contiene 8: 1.000.000 / 8 = 125.000. È il conto che serve per passare dalla velocità di una connessione, in megabit al secondo, alla velocità di download in megabyte al secondo."}},{"@type":"Question","name":"Quando si usano i multipli binari?","acceptedAnswer":{"@type":"Answer","text":"Quando la quantità nasce come potenza di 2, come la capacità di un modulo di memoria RAM. Per la capienza di dischi, chiavette e reti si usano normalmente i multipli decimali. Indicare il simbolo giusto evita lo scarto fra quanto acquistato e quanto mostrato."}}]}</script>
@@ -115,7 +115,18 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Kilobyte e kibibyte: due serie di multipli</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Tabelle di conversione</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="conv-grid">
+        <figure class="conv-tab"><figcaption>Da GB (decimali) a GiB (binari)</figcaption><table><thead><tr><th scope="col">Gigabyte decimale (GB)</th><th scope="col">Gibibyte binario (GiB)</th></tr></thead><tbody><tr><td>1 GB</td><td>0,931323 GiB</td></tr><tr><td>16 GB</td><td>14,901161 GiB</td></tr><tr><td>32 GB</td><td>29,802322 GiB</td></tr><tr><td>64 GB</td><td>59,604645 GiB</td></tr><tr><td>128 GB</td><td>119,20929 GiB</td></tr><tr><td>256 GB</td><td>238,418579 GiB</td></tr><tr><td>500 GB</td><td>465,661287 GiB</td></tr><tr><td>1000 GB</td><td>931,322575 GiB</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da TB (decimali) a GiB (binari)</figcaption><table><thead><tr><th scope="col">Terabyte decimale (TB)</th><th scope="col">Gibibyte binario (GiB)</th></tr></thead><tbody><tr><td>0,5 TB</td><td>465,661287 GiB</td></tr><tr><td>1 TB</td><td>931,322575 GiB</td></tr><tr><td>2 TB</td><td>1862,645149 GiB</td></tr><tr><td>4 TB</td><td>3725,290298 GiB</td></tr><tr><td>8 TB</td><td>7450,580597 GiB</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da MiB (binari) a MB (decimali)</figcaption><table><thead><tr><th scope="col">Mebibyte binario (MiB)</th><th scope="col">Megabyte decimale (MB)</th></tr></thead><tbody><tr><td>1 MiB</td><td>1,048576 MB</td></tr><tr><td>100 MiB</td><td>104,8576 MB</td></tr><tr><td>512 MiB</td><td>536,870912 MB</td></tr><tr><td>1024 MiB</td><td>1073,741824 MB</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da byte a bit</figcaption><table><thead><tr><th scope="col">Byte (B)</th><th scope="col">Bit (bit)</th></tr></thead><tbody><tr><td>1 B</td><td>8 bit</td></tr><tr><td>8 B</td><td>64 bit</td></tr><tr><td>1024 B</td><td>8192 bit</td></tr><tr><td>1000000 B</td><td>8000000 bit</td></tr></tbody></table></figure>
+      </div>
+    </div>
+  </section>
+<section class="section">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Kilobyte e kibibyte: due serie di multipli</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="prose"><p>Un byte è fatto di 8 bit. Sopra il byte esistono due serie di multipli. I prefissi del Sistema Internazionale — kilo, mega, giga, tera — indicano sempre potenze di 10, e il BIPM precisa che non vanno usati per le potenze di 2. Per quelle la IEC ha definito i prefissi binari kibi, mebi, gibi e tebi, con i simboli KiB, MiB, GiB e TiB: 1 KiB = 1.024 byte, 1 MiB = 1.048.576 byte, 1 GiB = 1.073.741.824 byte.</p>
 <p>La distanza fra le due serie cresce a ogni gradino: 2,4% fra KB e KiB, 4,9% fra MB e MiB, 7,4% fra GB e GiB, quasi il 10% fra TB e TiB. Un disco da 1 TB contiene 10¹² byte; se un sistema operativo conta in potenze di 1.024 ma mostra il simbolo GB, lo stesso disco appare come circa 931 GB. I byte sono gli stessi: cambia solo l'unità con cui vengono contati.</p>
 <p>Le velocità di rete si esprimono in bit al secondo, le dimensioni dei file in byte. Una connessione da 100 megabit al secondo trasferisce al massimo 12,5 megabyte al secondo, prima di qualsiasi perdita dovuta ai protocolli di rete: per stimare quanto dura un download, dividi per 8 la velocità in bit.</p></div>
@@ -123,7 +134,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="faq">
       <details open><summary>Che differenza c'è fra GB e GiB?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Un GB (gigabyte) è un miliardo di byte, potenza di 10. Un GiB (gibibyte) è 2³⁰ byte, cioè 1.073.741.824: circa il 7,4% in più. La IEC ha introdotto i simboli binari proprio per distinguere le due misure, che in passato si scrivevano entrambe «GB».</p></div></details>
       <details><summary>Perché un disco da 1 TB mostra circa 931 GB?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Perché il produttore conta in potenze di 10 (1 TB = 10¹² byte), mentre il sistema operativo conta in potenze di 2 e usa comunque il simbolo GB. 10¹² byte divisi per 1.073.741.824 danno 931,32: sono «GiB», anche se scritti GB. Lo spazio non manca, è misurato con un'altra unità.</p></div></details>
@@ -134,7 +145,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <ul class="rel-list">
         <li><a class="rel" href="/convertitore-tempo/"><span class="re">Convertitori</span><span class="rn">Tempo</span></a></li>
         <li><a class="rel" href="/convertitore-energia/"><span class="re">Convertitori</span><span class="rn">Energia</span></a></li>
@@ -145,7 +156,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="fonti">
         <div class="fonti-head">
           <h3>Riferimenti usati nel calcolo</h3>
@@ -175,6 +186,6 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 
 <script src="/assets/js/runtime.js?v=25ca2aed"></script>
 
-<script src="/assets/js/calculators/convertitore-unita.js?v=3bddd0fc"></script>
+<script src="/assets/js/calculators/convertitore-unita.js?v=e2e81d06"></script>
 </body>
 </html>

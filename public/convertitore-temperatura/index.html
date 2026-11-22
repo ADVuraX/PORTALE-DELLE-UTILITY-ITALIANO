@@ -24,7 +24,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=e48ebb8c">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Temperatura – Celsius, Fahrenheit e Kelvin","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-temperatura/","description":"Converti la temperatura fra gradi Celsius, Fahrenheit e Kelvin con le formule di conversione, in entrambe le direzioni.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Qual è la formula da Celsius a Fahrenheit?","acceptedAnswer":{"@type":"Answer","text":"Moltiplica per 9/5 (cioè 1,8) e aggiungi 32: °F = °C × 1,8 + 32. Per esempio 25 °C × 1,8 + 32 = 77 °F. Per tornare indietro: sottrai 32 e moltiplica per 5/9."}},{"@type":"Question","name":"Come si passa da kelvin a gradi Celsius?","acceptedAnswer":{"@type":"Answer","text":"Sottrai 273,15: 300 K sono 26,85 °C. In senso inverso aggiungi 273,15. Il gradino è lo stesso nelle due scale, quindi una differenza di temperatura di 1 K è uguale a una differenza di 1 °C."}},{"@type":"Question","name":"Cos'è lo zero assoluto?","acceptedAnswer":{"@type":"Answer","text":"È lo zero della scala kelvin, pari a −273,15 °C e −459,67 °F: il limite inferiore della scala termodinamica. Per questo le temperature espresse in kelvin, nella vita di tutti i giorni, non sono mai negative."}},{"@type":"Question","name":"A quale temperatura Celsius e Fahrenheit coincidono?","acceptedAnswer":{"@type":"Answer","text":"A −40. Imponendo °F = °C nella formula °F = °C × 9/5 + 32 si ottiene °C = −40: −40 °C e −40 °F sono la stessa temperatura."}}]}</script>
@@ -115,7 +115,17 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Celsius, Fahrenheit e kelvin: perché non basta un fattore</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Tabelle di conversione</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="conv-grid">
+        <figure class="conv-tab"><figcaption>Da gradi Celsius a Fahrenheit</figcaption><table><thead><tr><th scope="col">Celsius (°C)</th><th scope="col">Fahrenheit (°F)</th></tr></thead><tbody><tr><td>-40 °C</td><td>-40 °F</td></tr><tr><td>-20 °C</td><td>-4 °F</td></tr><tr><td>-10 °C</td><td>14 °F</td></tr><tr><td>0 °C</td><td>32 °F</td></tr><tr><td>10 °C</td><td>50 °F</td></tr><tr><td>20 °C</td><td>68 °F</td></tr><tr><td>25 °C</td><td>77 °F</td></tr><tr><td>30 °C</td><td>86 °F</td></tr><tr><td>35 °C</td><td>95 °F</td></tr><tr><td>36,5 °C</td><td>97,7 °F</td></tr><tr><td>37 °C</td><td>98,6 °F</td></tr><tr><td>38 °C</td><td>100,4 °F</td></tr><tr><td>39 °C</td><td>102,2 °F</td></tr><tr><td>40 °C</td><td>104 °F</td></tr><tr><td>100 °C</td><td>212 °F</td></tr><tr><td>180 °C</td><td>356 °F</td></tr><tr><td>200 °C</td><td>392 °F</td></tr><tr><td>250 °C</td><td>482 °F</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da gradi Fahrenheit a Celsius</figcaption><table><thead><tr><th scope="col">Fahrenheit (°F)</th><th scope="col">Celsius (°C)</th></tr></thead><tbody><tr><td>0 °F</td><td>-17,777778 °C</td></tr><tr><td>32 °F</td><td>0 °C</td></tr><tr><td>50 °F</td><td>10 °C</td></tr><tr><td>68 °F</td><td>20 °C</td></tr><tr><td>77 °F</td><td>25 °C</td></tr><tr><td>86 °F</td><td>30 °C</td></tr><tr><td>98,6 °F</td><td>37 °C</td></tr><tr><td>100 °F</td><td>37,777778 °C</td></tr><tr><td>212 °F</td><td>100 °C</td></tr><tr><td>350 °F</td><td>176,666667 °C</td></tr><tr><td>400 °F</td><td>204,444444 °C</td></tr><tr><td>450 °F</td><td>232,222222 °C</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da gradi Celsius a kelvin</figcaption><table><thead><tr><th scope="col">Celsius (°C)</th><th scope="col">Kelvin (K)</th></tr></thead><tbody><tr><td>-273,15 °C</td><td>0 K</td></tr><tr><td>-100 °C</td><td>173,15 K</td></tr><tr><td>0 °C</td><td>273,15 K</td></tr><tr><td>20 °C</td><td>293,15 K</td></tr><tr><td>25 °C</td><td>298,15 K</td></tr><tr><td>37 °C</td><td>310,15 K</td></tr><tr><td>100 °C</td><td>373,15 K</td></tr></tbody></table></figure>
+      </div>
+    </div>
+  </section>
+<section class="section">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Celsius, Fahrenheit e kelvin: perché non basta un fattore</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="prose"><p>Celsius e kelvin hanno gradini della stessa ampiezza ma partono da zeri diversi: la temperatura in kelvin è quella in gradi Celsius più 273,15. Lo zero della scala kelvin è lo zero assoluto, −273,15 °C, il limite inferiore della scala termodinamica. Per lo stesso motivo il Sistema Internazionale scrive «kelvin», senza «gradi».</p>
 <p>La scala Fahrenheit ha gradini più piccoli — un grado Fahrenheit vale 5/9 di grado Celsius — e uno zero spostato. Le formule sono °F = °C × 9/5 + 32 e °C = (°F − 32) × 5/9. A pressione atmosferica normale l'acqua gela a 32 °F e bolle a 212 °F.</p>
 <p>Per questo la conversione non è proporzionale: 20 °C non sono il doppio di 10 °C quando li esprimi in Fahrenheit, perché diventano 68 °F e 50 °F. C'è un solo valore in cui le due scale coincidono: −40.</p>
@@ -125,7 +135,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="faq">
       <details open><summary>Qual è la formula da Celsius a Fahrenheit?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Moltiplica per 9/5 (cioè 1,8) e aggiungi 32: °F = °C × 1,8 + 32. Per esempio 25 °C × 1,8 + 32 = 77 °F. Per tornare indietro: sottrai 32 e moltiplica per 5/9.</p></div></details>
       <details><summary>Come si passa da kelvin a gradi Celsius?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Sottrai 273,15: 300 K sono 26,85 °C. In senso inverso aggiungi 273,15. Il gradino è lo stesso nelle due scale, quindi una differenza di temperatura di 1 K è uguale a una differenza di 1 °C.</p></div></details>
@@ -136,7 +146,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <ul class="rel-list">
         <li><a class="rel" href="/convertitore-energia/"><span class="re">Convertitori</span><span class="rn">Energia</span></a></li>
         <li><a class="rel" href="/convertitore-pressione/"><span class="re">Convertitori</span><span class="rn">Pressione</span></a></li>
@@ -147,7 +157,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="fonti">
         <div class="fonti-head">
           <h3>Riferimenti usati nel calcolo</h3>
@@ -177,6 +187,6 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 
 <script src="/assets/js/runtime.js?v=25ca2aed"></script>
 
-<script src="/assets/js/calculators/convertitore-unita.js?v=3bddd0fc"></script>
+<script src="/assets/js/calculators/convertitore-unita.js?v=e2e81d06"></script>
 </body>
 </html>

@@ -89,6 +89,56 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da chilocalorie a kilojoule",
+      "da": "kcal",
+      "a": "kJ",
+      "valori": [
+        1,
+        100,
+        250,
+        500,
+        1000,
+        2000,
+        2500
+      ]
+    },
+    {
+      "titolo": "Da kilojoule a chilocalorie",
+      "da": "kJ",
+      "a": "kcal",
+      "valori": [
+        100,
+        500,
+        1000,
+        2000,
+        8400
+      ]
+    },
+    {
+      "titolo": "Da kilowattora a chilocalorie",
+      "da": "kWh",
+      "a": "kcal",
+      "valori": [
+        1,
+        2,
+        10,
+        100
+      ]
+    },
+    {
+      "titolo": "Da wattora a joule",
+      "da": "Wh",
+      "a": "J",
+      "valori": [
+        1,
+        10,
+        100,
+        1000
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Joule, calorie, kilowattora e BTU",
     "corpo": [

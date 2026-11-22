@@ -50,6 +50,11 @@ SEO. La build **fallisce** se un blocco richiesto manca o è sotto-standard.
     // format: currency | percent | number | text
   },
 
+  // Solo convertitori (logicId unita-v1), opzionale: tabelle calcolate in build con lo
+  // stesso calcolatore della pagina (scripts/lib/tabelle.mjs). `da`/`a` fra le opzioni
+  // dei select, almeno 3 valori. La build fallisce se un'unità non è della pagina.
+  "tabelle": [ { "titolo": "Da pollici a centimetri", "da": "in", "a": "cm", "valori": [1, 2, 55] } ],
+
   "spiegazione": { "titolo": "...", "corpo": "min 150 parole" },
   "esempi": [ { "titolo": "...", "risultatoAtteso": "..." } ],   // min 2
   "faq": [ { "domanda": "...", "risposta": "..." } ],            // min 4

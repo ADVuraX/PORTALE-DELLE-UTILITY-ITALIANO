@@ -24,7 +24,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=e48ebb8c">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Tempo – Secondi, Minuti, Ore e Giorni","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-tempo/","description":"Converti millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni, con il fattore di conversione.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanti secondi ci sono in un giorno?","acceptedAnswer":{"@type":"Answer","text":"86.400: 24 ore per 60 minuti per 60 secondi. In una settimana sono 604.800 secondi."}},{"@type":"Question","name":"Quanto dura un mese in questo convertitore?","acceptedAnswer":{"@type":"Answer","text":"30,4375 giorni, cioè un dodicesimo dell'anno medio di 365,25 giorni. È una media: per un mese preciso, come febbraio o agosto, conta i suoi giorni reali."}},{"@type":"Question","name":"Perché l'anno vale 365,25 giorni e non 365?","acceptedAnswer":{"@type":"Answer","text":"Perché ogni quattro anni ce n'è uno bisestile di 366 giorni: la media su quattro anni è 365,25. Il calendario gregoriano corregge ancora di poco, saltando tre bisestili ogni quattro secoli, e arriva a 365,2425 giorni."}},{"@type":"Question","name":"Fra ore, minuti e secondi il risultato è esatto?","acceptedAnswer":{"@type":"Answer","text":"Sì. Da millisecondi a settimane i rapporti sono numeri fissi (1.000, 60, 60, 24, 7), quindi la conversione è esatta. Le approssimazioni riguardano solo mesi e anni, che il convertitore tratta come durate medie."}}]}</script>
@@ -115,7 +115,18 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Secondi, giorni, mesi e anni: cosa è esatto e cosa è una media</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Tabelle di conversione</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="conv-grid">
+        <figure class="conv-tab"><figcaption>Da ore a minuti</figcaption><table><thead><tr><th scope="col">Ora (h)</th><th scope="col">Minuto (min)</th></tr></thead><tbody><tr><td>0,25 h</td><td>15 min</td></tr><tr><td>0,5 h</td><td>30 min</td></tr><tr><td>0,75 h</td><td>45 min</td></tr><tr><td>1 h</td><td>60 min</td></tr><tr><td>1,5 h</td><td>90 min</td></tr><tr><td>2 h</td><td>120 min</td></tr><tr><td>3 h</td><td>180 min</td></tr><tr><td>8 h</td><td>480 min</td></tr><tr><td>24 h</td><td>1440 min</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da minuti a ore</figcaption><table><thead><tr><th scope="col">Minuto (min)</th><th scope="col">Ora (h)</th></tr></thead><tbody><tr><td>15 min</td><td>0,25 h</td></tr><tr><td>30 min</td><td>0,5 h</td></tr><tr><td>45 min</td><td>0,75 h</td></tr><tr><td>90 min</td><td>1,5 h</td></tr><tr><td>120 min</td><td>2 h</td></tr><tr><td>480 min</td><td>8 h</td></tr><tr><td>1440 min</td><td>24 h</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da giorni a ore</figcaption><table><thead><tr><th scope="col">Giorno (d)</th><th scope="col">Ora (h)</th></tr></thead><tbody><tr><td>1 giorno</td><td>24 h</td></tr><tr><td>2 giorni</td><td>48 h</td></tr><tr><td>3 giorni</td><td>72 h</td></tr><tr><td>7 giorni</td><td>168 h</td></tr><tr><td>10 giorni</td><td>240 h</td></tr><tr><td>30 giorni</td><td>720 h</td></tr><tr><td>365 giorni</td><td>8760 h</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da giorni a settimane</figcaption><table><thead><tr><th scope="col">Giorno (d)</th><th scope="col">Settimana (wk)</th></tr></thead><tbody><tr><td>7 giorni</td><td>1 settimana</td></tr><tr><td>14 giorni</td><td>2 settimane</td></tr><tr><td>30 giorni</td><td>4,285714 settimane</td></tr><tr><td>60 giorni</td><td>8,571429 settimane</td></tr><tr><td>90 giorni</td><td>12,857143 settimane</td></tr><tr><td>180 giorni</td><td>25,714286 settimane</td></tr><tr><td>365 giorni</td><td>52,142857 settimane</td></tr></tbody></table></figure>
+      </div>
+    </div>
+  </section>
+<section class="section">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Secondi, giorni, mesi e anni: cosa è esatto e cosa è una media</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="prose"><p>Il secondo è l'unità di tempo del Sistema Internazionale, definito dalla frequenza di una transizione dell'atomo di cesio-133. Minuto, ora e giorno sono unità accettate per l'uso con il Sistema Internazionale, con valori esatti: 60, 3.600 e 86.400 secondi. Una settimana sono 604.800 secondi, cioè 168 ore.</p>
 <p>Mesi e anni invece non hanno una durata fissa: un mese va da 28 a 31 giorni, un anno da 365 a 366. Il convertitore usa l'anno medio di 365,25 giorni (l'anno giuliano) e un mese pari a un dodicesimo di quell'anno, 30,4375 giorni. Tre mesi risultano così 91,3125 giorni, un valore medio che non coincide con nessun trimestre reale.</p>
 <p>Il calendario gregoriano che usiamo ha un anno medio un po' più corto, 365,2425 giorni, perché in quattro secoli salta tre anni bisestili: gli anni secolari sono bisestili solo se divisibili per 400. Fra le due medie la differenza è di circa 11 minuti all'anno.</p>
@@ -124,7 +135,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="faq">
       <details open><summary>Quanti secondi ci sono in un giorno?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>86.400: 24 ore per 60 minuti per 60 secondi. In una settimana sono 604.800 secondi.</p></div></details>
       <details><summary>Quanto dura un mese in questo convertitore?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>30,4375 giorni, cioè un dodicesimo dell'anno medio di 365,25 giorni. È una media: per un mese preciso, come febbraio o agosto, conta i suoi giorni reali.</p></div></details>
@@ -135,7 +146,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <ul class="rel-list">
         <li><a class="rel" href="/convertitore-velocita/"><span class="re">Convertitori</span><span class="rn">Velocità</span></a></li>
         <li><a class="rel" href="/convertitore-dati/"><span class="re">Convertitori</span><span class="rn">Dati Digitali</span></a></li>
@@ -146,7 +157,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="fonti">
         <div class="fonti-head">
           <h3>Riferimenti usati nel calcolo</h3>
@@ -176,6 +187,6 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 
 <script src="/assets/js/runtime.js?v=25ca2aed"></script>
 
-<script src="/assets/js/calculators/convertitore-unita.js?v=3bddd0fc"></script>
+<script src="/assets/js/calculators/convertitore-unita.js?v=e2e81d06"></script>
 </body>
 </html>

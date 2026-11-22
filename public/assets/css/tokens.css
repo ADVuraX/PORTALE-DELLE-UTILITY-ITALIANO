@@ -264,6 +264,16 @@ body[data-searching="true"] .cat-list.is-clip li{filter:none;}
 .prose td:first-child{font-family:var(--mono);color:var(--ink);font-weight:600;}
 .prose .tabella-coppie td:nth-child(odd){font-family:var(--mono);color:var(--ink);font-weight:600;}
 .prose .tabella+p{margin-top:var(--s4);}
+
+/* Tabelle di conversione (convertitori): valori calcolati in build dal convertitore stesso. */
+.conv-grid{display:grid;grid-template-columns:1fr;gap:var(--s6) var(--s7);}
+@media(min-width:760px){.conv-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.conv-tab{margin:0;min-width:0;}
+.conv-tab figcaption{font-family:var(--display);font-size:19px;letter-spacing:-.01em;color:var(--ink);margin:0 0 var(--s3);}
+.conv-tab table{border-collapse:collapse;width:100%;font-size:15px;}
+.conv-tab th{font-family:var(--mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:400;color:var(--ink-faint);text-align:left;padding:var(--s2) var(--s4) var(--s2) 0;border-bottom:1px solid var(--line-strong);}
+.conv-tab td{font-family:var(--mono);padding:var(--s2) var(--s4) var(--s2) 0;border-bottom:1px solid var(--line);color:var(--ink-soft);overflow-wrap:anywhere;}
+.conv-tab td:first-child{color:var(--ink);font-weight:600;white-space:nowrap;}
 .prose a{word-break:break-word;}
 
 /* ---------- Pagina tool: form / risultato in colonne diseguali ---------- */

@@ -89,6 +89,66 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da ore a minuti",
+      "da": "h",
+      "a": "min",
+      "valori": [
+        0.25,
+        0.5,
+        0.75,
+        1,
+        1.5,
+        2,
+        3,
+        8,
+        24
+      ]
+    },
+    {
+      "titolo": "Da minuti a ore",
+      "da": "min",
+      "a": "h",
+      "valori": [
+        15,
+        30,
+        45,
+        90,
+        120,
+        480,
+        1440
+      ]
+    },
+    {
+      "titolo": "Da giorni a ore",
+      "da": "d",
+      "a": "h",
+      "valori": [
+        1,
+        2,
+        3,
+        7,
+        10,
+        30,
+        365
+      ]
+    },
+    {
+      "titolo": "Da giorni a settimane",
+      "da": "d",
+      "a": "wk",
+      "valori": [
+        7,
+        14,
+        30,
+        60,
+        90,
+        180,
+        365
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Secondi, giorni, mesi e anni: cosa è esatto e cosa è una media",
     "corpo": [

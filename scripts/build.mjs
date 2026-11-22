@@ -22,6 +22,7 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { validateTool, validateSite, validatePages } from "./lib/validate.mjs";
 import { controllaQualita } from "./lib/qualita.mjs";
+import { caricaCalcolatore, validaTabelle, calcolaTabelle } from "./lib/tabelle.mjs";
 import {
   renderToolPage, renderHome, renderClusterPage, renderInfoPage, renderSitemap,
   renderRobots, renderAdsTxt, renderNotFound, impostaPaginePiede,
@@ -100,7 +101,7 @@ async function main() {
   const warnings = [];
   for (const cfg of configs) {
     const r = validateTool(cfg, allSlugs, scriptFiles);
-    errors.push(...r.errors);
+    errors.push(...r.errors, ...validaTabelle(cfg));
     warnings.push(...r.warnings);
   }
   const siteRes = validateSite(configs, site);
@@ -124,7 +125,9 @@ async function main() {
 
   // --- Generazione: pagine tool ---
   for (const cfg of configs) {
-    await emit(cfg.slug, renderToolPage(cfg, site, toolsBySlug, ver));
+    // Tabelle di conversione: calcolate con il calcolatore della pagina stessa.
+    const tabelle = cfg.tabelle ? calcolaTabelle(cfg, caricaCalcolatore(ROOT, cfg.tool)) : null;
+    await emit(cfg.slug, renderToolPage(cfg, site, toolsBySlug, ver, tabelle));
     console.log(GRN(`  ✓ ${DIM("/")}${cfg.slug}/`));
   }
 

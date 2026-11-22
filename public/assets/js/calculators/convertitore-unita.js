@@ -182,11 +182,13 @@
       formula = "1 " + (ud.s1 || ud.s) + " = " + fmt(uno) + " " + ua.s;
     }
 
+    // Singolare quando il numero mostrato è 1 («1 settimana», non «1 settimane»).
+    var testo = fmt(out);
     return {
-      risultato: fmt(out) + " " + ua.s,
+      risultato: testo + " " + (testo === "1" && ua.s1 ? ua.s1 : ua.s),
       valoreNum: out,
       formula: formula,
-      simboloDa: ud.s,
+      simboloDa: valore === 1 && ud.s1 ? ud.s1 : ud.s,
       simboloA: ua.s,
     };
   }

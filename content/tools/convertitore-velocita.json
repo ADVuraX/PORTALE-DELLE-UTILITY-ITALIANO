@@ -81,6 +81,63 @@
       }
     ]
   },
+  "tabelle": [
+    {
+      "titolo": "Da km/h a miglia orarie",
+      "da": "km/h",
+      "a": "mph",
+      "valori": [
+        30,
+        50,
+        70,
+        90,
+        100,
+        110,
+        130,
+        200
+      ]
+    },
+    {
+      "titolo": "Da miglia orarie a km/h",
+      "da": "mph",
+      "a": "km/h",
+      "valori": [
+        20,
+        30,
+        50,
+        60,
+        70,
+        100
+      ]
+    },
+    {
+      "titolo": "Da nodi a km/h",
+      "da": "kn",
+      "a": "km/h",
+      "valori": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        50
+      ]
+    },
+    {
+      "titolo": "Da metri al secondo a km/h",
+      "da": "m/s",
+      "a": "km/h",
+      "valori": [
+        1,
+        5,
+        10,
+        20,
+        30,
+        100,
+        340
+      ]
+    }
+  ],
   "spiegazione": {
     "titolo": "Chilometri orari, nodi e Mach",
     "corpo": [

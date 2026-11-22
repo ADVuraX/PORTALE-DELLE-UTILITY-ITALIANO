@@ -24,7 +24,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=e48ebb8c">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Area – Metri Quadri, Ettari e Acri","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-area/","description":"Converti metri quadri, centimetri quadri, ettari, are, chilometri quadri, acri, piedi e iarde quadrate, con il fattore di conversione.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come si leggono ettari, are e centiare in una visura catastale?","acceptedAnswer":{"@type":"Answer","text":"Sono tre colonne della stessa misura. Gli ettari valgono 10.000 m² ciascuno, le are 100 m², le centiare 1 m². «1 ha 20 are 05 ca» significa quindi 10.000 + 2.000 + 5 = 12.005 m². Nella visura analitica la stessa superficie compare già in metri quadri."}},{"@type":"Question","name":"Perché fra metri quadri e centimetri quadri il fattore è 10.000?","acceptedAnswer":{"@type":"Answer","text":"Perché in una superficie entrambe le dimensioni cambiano unità. Un metro è 100 centimetri in lunghezza e 100 in larghezza, quindi un metro quadro contiene 100 × 100 = 10.000 centimetri quadri. Lo stesso vale per tutte le unità al quadrato."}},{"@type":"Question","name":"Quanti metri quadri sono 1.000 piedi quadrati?","acceptedAnswer":{"@type":"Answer","text":"92,90304 m². Un piede è 0,3048 m esatti, un piede quadrato 0,3048 × 0,3048 = 0,09290304 m², e mille piedi quadrati sono mille volte tanto."}},{"@type":"Question","name":"È più grande un acro o un ettaro?","acceptedAnswer":{"@type":"Answer","text":"L'ettaro. Un acro internazionale vale 4.046,8564224 m², cioè circa 0,405 ettari; un ettaro corrisponde a circa 2,471 acri."}}]}</script>
@@ -115,7 +115,18 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">02</span><h2>Superfici: dalla visura catastale ai piedi quadrati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">02</span><h2>Tabelle di conversione</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="conv-grid">
+        <figure class="conv-tab"><figcaption>Da metri quadri a piedi quadrati</figcaption><table><thead><tr><th scope="col">Metro quadrato (m²)</th><th scope="col">Piede quadrato (ft²)</th></tr></thead><tbody><tr><td>1 m²</td><td>10,76391 ft²</td></tr><tr><td>10 m²</td><td>107,639104 ft²</td></tr><tr><td>50 m²</td><td>538,195521 ft²</td></tr><tr><td>80 m²</td><td>861,112833 ft²</td></tr><tr><td>100 m²</td><td>1076,391042 ft²</td></tr><tr><td>150 m²</td><td>1614,586563 ft²</td></tr><tr><td>1000 m²</td><td>10763,910417 ft²</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da piedi quadrati a metri quadri</figcaption><table><thead><tr><th scope="col">Piede quadrato (ft²)</th><th scope="col">Metro quadrato (m²)</th></tr></thead><tbody><tr><td>100 ft²</td><td>9,290304 m²</td></tr><tr><td>500 ft²</td><td>46,45152 m²</td></tr><tr><td>800 ft²</td><td>74,322432 m²</td></tr><tr><td>1000 ft²</td><td>92,90304 m²</td></tr><tr><td>1500 ft²</td><td>139,35456 m²</td></tr><tr><td>2000 ft²</td><td>185,80608 m²</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da ettari ad acri</figcaption><table><thead><tr><th scope="col">Ettaro (ha)</th><th scope="col">Acro (ac)</th></tr></thead><tbody><tr><td>0,5 ha</td><td>1,235527 ac</td></tr><tr><td>1 ha</td><td>2,471054 ac</td></tr><tr><td>2 ha</td><td>4,942108 ac</td></tr><tr><td>5 ha</td><td>12,355269 ac</td></tr><tr><td>10 ha</td><td>24,710538 ac</td></tr><tr><td>100 ha</td><td>247,105381 ac</td></tr></tbody></table></figure>
+        <figure class="conv-tab"><figcaption>Da ettari a metri quadri</figcaption><table><thead><tr><th scope="col">Ettaro (ha)</th><th scope="col">Metro quadrato (m²)</th></tr></thead><tbody><tr><td>0,1 ha</td><td>1000 m²</td></tr><tr><td>0,5 ha</td><td>5000 m²</td></tr><tr><td>1 ha</td><td>10000 m²</td></tr><tr><td>2 ha</td><td>20000 m²</td></tr><tr><td>10 ha</td><td>100000 m²</td></tr></tbody></table></figure>
+      </div>
+    </div>
+  </section>
+<section class="section">
+    <div class="wrap">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Superfici: dalla visura catastale ai piedi quadrati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="prose"><p>Una superficie si misura in unità al quadrato, e il fattore fra due unità è il quadrato di quello fra le lunghezze. Un metro sono 100 centimetri, ma un metro quadro sono 100 × 100 = 10.000 centimetri quadri; un chilometro quadro è un milione di metri quadri. Dimenticare il quadrato è l'errore più frequente nelle conversioni fatte a mano.</p>
 <p>Nel catasto terreni la visura sintetica dell'Agenzia delle Entrate indica la superficie in ettari, are e centiare; quella analitica direttamente in metri quadri. Un'ara vale 100 m², un ettaro 100 are, cioè 10.000 m², e una centiara è un centesimo di ara: un metro quadro. Una particella di 2 ettari, 35 are e 40 centiare misura quindi 23.540 m².</p>
 <p>Se leggi una superficie in piedi quadrati, ricorda che il piede vale 0,3048 metri esatti: un piede quadrato è 0,09290304 m², e 1.500 piedi quadrati sono circa 139 m². Per i terreni anglosassoni si usa l'acro, che nella definizione internazionale vale 4.046,8564224 m², poco più di 0,4 ettari.</p>
@@ -124,7 +135,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">03</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">04</span><h2>Domande frequenti</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="faq">
       <details open><summary>Come si leggono ettari, are e centiare in una visura catastale?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Sono tre colonne della stessa misura. Gli ettari valgono 10.000 m² ciascuno, le are 100 m², le centiare 1 m². «1 ha 20 are 05 ca» significa quindi 10.000 + 2.000 + 5 = 12.005 m². Nella visura analitica la stessa superficie compare già in metri quadri.</p></div></details>
       <details><summary>Perché fra metri quadri e centimetri quadri il fattore è 10.000?<span class="plus" aria-hidden="true"></span></summary><div class="ans"><p>Perché in una superficie entrambe le dimensioni cambiano unità. Un metro è 100 centimetri in lunghezza e 100 in larghezza, quindi un metro quadro contiene 100 × 100 = 10.000 centimetri quadri. Lo stesso vale per tutte le unità al quadrato.</p></div></details>
@@ -135,7 +146,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">04</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">05</span><h2>Strumenti collegati</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <ul class="rel-list">
         <li><a class="rel" href="/convertitore-lunghezza/"><span class="re">Convertitori</span><span class="rn">Lunghezza</span></a></li>
         <li><a class="rel" href="/convertitore-volume/"><span class="re">Convertitori</span><span class="rn">Volume</span></a></li>
@@ -146,7 +157,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
   </section>
 <section class="section">
     <div class="wrap">
-      <div class="sec-head"><span class="sec-num">05</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
+      <div class="sec-head"><span class="sec-num">06</span><h2>Fonti e metodo</h2><span class="sec-rule" aria-hidden="true"></span></div>
       <div class="fonti">
         <div class="fonti-head">
           <h3>Riferimenti usati nel calcolo</h3>
@@ -177,6 +188,6 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
 
 <script src="/assets/js/runtime.js?v=25ca2aed"></script>
 
-<script src="/assets/js/calculators/convertitore-unita.js?v=3bddd0fc"></script>
+<script src="/assets/js/calculators/convertitore-unita.js?v=e2e81d06"></script>
 </body>
 </html>
