@@ -5,7 +5,7 @@
   "updated": "2026-11",
   "seo": {
     "title": "Calcolo IBAN Italiano – Da CIN, ABI, CAB e Numero di Conto",
-    "metaDescription": "Componi l'IBAN italiano dalle coordinate bancarie: inserisci CIN, ABI, CAB e numero di conto e ottieni le due cifre di controllo calcolate con il metodo ISO 13616.",
+    "metaDescription": "Componi l'IBAN italiano da CIN, ABI, CAB e numero di conto: le due cifre di controllo sono calcolate con il metodo della norma ISO 13616.",
     "primaryKeyword": "calcolo iban",
     "canonical": "/calcolo-iban/"
   },

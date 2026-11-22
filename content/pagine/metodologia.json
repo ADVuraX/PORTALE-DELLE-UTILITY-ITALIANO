@@ -7,8 +7,8 @@
   "kicker": "Metodologia e fonti",
   "aggiornato": "2026-10",
   "seo": {
-    "title": "Metodologia e fonti: come verifichiamo i calcoli — {{brand}}",
-    "metaDescription": "Il metodo in quattro livelli con cui ogni strumento viene costruito e controllato: fonti ufficiali, test automatici sui calcoli, verifica delle policy, controllo dei testi. Con il registro delle correzioni."
+    "title": "Metodologia e fonti — {{brand}}",
+    "metaDescription": "Il metodo in quattro livelli con cui costruiamo e controlliamo ogni strumento: fonti ufficiali, test sui calcoli, policy, testi e correzioni."
   },
   "lede": "Su questo sito si calcolano stipendi, imposte e contributi: un errore non è un refuso, è una persona che prende una decisione su un numero sbagliato. Per questo ogni strumento e ogni testo passano da quattro livelli di controllo prima di essere pubblicati, e ogni correzione viene annotata qui.",
   "sezioni": [

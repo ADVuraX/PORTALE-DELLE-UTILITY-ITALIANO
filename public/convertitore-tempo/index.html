@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Convertitore Tempo – Secondi, Minuti, Ore e Giorni</title>
-<meta name="description" content="Converti durate tra millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni. Calcolo immediato e gratuito nel browser, con fattore di conversione mostrato.">
+<meta name="description" content="Converti millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni, con il fattore di conversione.">
 <link rel="canonical" href="https://utilityitalia.it/convertitore-tempo/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Utility Italia">
 <meta property="og:title" content="Convertitore Tempo – Secondi, Minuti, Ore e Giorni">
-<meta property="og:description" content="Converti durate tra millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni. Calcolo immediato e gratuito nel browser, con fattore di conversione mostrato.">
+<meta property="og:description" content="Converti millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni, con il fattore di conversione.">
 <meta property="og:url" content="https://utilityitalia.it/convertitore-tempo/">
 <meta property="og:image" content="https://utilityitalia.it/assets/og/convertitore-tempo.png?v=6ccfaf63">
 <meta property="og:image:type" content="image/png">
@@ -20,11 +20,13 @@
 <script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 window.__toggleTheme=function(){var d=document.documentElement,cur=d.getAttribute("data-theme"),sysDark=matchMedia("(prefers-color-scheme:dark)").matches,next=cur?(cur==="dark"?"light":"dark"):(sysDark?"light":"dark");d.setAttribute("data-theme",next);try{localStorage.setItem("theme",next);}catch(e){}var b=document.querySelector(".theme-toggle");if(b)b.setAttribute("aria-pressed",String(next==="dark"));};
 window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocationMessage==="function"){g.showRevocationMessage();return;}location.href="/cookie/";};</script>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=7e351b7d">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Tempo – Secondi, Minuti, Ore e Giorni","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-tempo/","description":"Converti durate tra millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni. Calcolo immediato e gratuito nel browser, con fattore di conversione mostrato.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Convertitore Tempo – Secondi, Minuti, Ore e Giorni","applicationCategory":"UtilitiesApplication","operatingSystem":"Web","url":"https://utilityitalia.it/convertitore-tempo/","description":"Converti millisecondi, secondi, minuti, ore, giorni, settimane, mesi e anni, con il fattore di conversione.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanti secondi ci sono in un giorno?","acceptedAnswer":{"@type":"Answer","text":"86.400: 24 ore per 60 minuti per 60 secondi. In una settimana sono 604.800 secondi."}},{"@type":"Question","name":"Quanto dura un mese in questo convertitore?","acceptedAnswer":{"@type":"Answer","text":"30,4375 giorni, cioè un dodicesimo dell'anno medio di 365,25 giorni. È una media: per un mese preciso, come febbraio o agosto, conta i suoi giorni reali."}},{"@type":"Question","name":"Perché l'anno vale 365,25 giorni e non 365?","acceptedAnswer":{"@type":"Answer","text":"Perché ogni quattro anni ce n'è uno bisestile di 366 giorni: la media su quattro anni è 365,25. Il calendario gregoriano corregge ancora di poco, saltando tre bisestili ogni quattro secoli, e arriva a 365,2425 giorni."}},{"@type":"Question","name":"Fra ore, minuti e secondi il risultato è esatto?","acceptedAnswer":{"@type":"Answer","text":"Sì. Da millisecondi a settimane i rapporti sono numeri fissi (1.000, 60, 60, 24, 7), quindi la conversione è esatta. Le approssimazioni riguardano solo mesi e anni, che il convertitore tratta come durate medie."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://utilityitalia.it/"},{"@type":"ListItem","position":2,"name":"Convertitori","item":"https://utilityitalia.it/convertitori/"},{"@type":"ListItem","position":3,"name":"Convertitore di Tempo","item":"https://utilityitalia.it/convertitore-tempo/"}]}</script>
 </head>
@@ -139,6 +141,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
         <li><a class="rel" href="/convertitore-dati/"><span class="re">Convertitori</span><span class="rn">Dati Digitali</span></a></li>
         <li><a class="rel" href="/convertitore-lunghezza/"><span class="re">Convertitori</span><span class="rn">Lunghezza</span></a></li>
       </ul>
+      <p class="rel-more"><span class="rm-h">Altri convertitori</span> <a href="/convertitore-energia/">Energia</a> · <a href="/convertitore-peso/">Peso e Massa</a> · <a href="/convertitore-pressione/">Pressione</a> · <a href="/convertitore-area/">Superficie</a> · <a href="/convertitore-temperatura/">Temperatura</a> · <a href="/convertitore-valuta/">Valuta</a> · <a href="/convertitore-volume/">Volume</a> · <a href="/convertitori/">tutta l'area</a></p>
     </div>
   </section>
 <section class="section">

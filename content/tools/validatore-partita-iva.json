@@ -4,8 +4,8 @@
   "tema": "imprese",
   "updated": "2026-10",
   "seo": {
-    "title": "Validatore Partita IVA – Controllo della Cifra di Controllo e Formato UE",
-    "metaDescription": "Verifica se una partita IVA italiana è formalmente corretta: 11 cifre e cifra di controllo secondo il D.M. 23/12/1976, con matricola, codice dell'ufficio e formato per VIES.",
+    "title": "Validatore Partita IVA – Cifra di Controllo e Formato UE",
+    "metaDescription": "Verifica se una partita IVA italiana è formalmente corretta: 11 cifre e cifra di controllo del D.M. 23/12/1976, con matricola, ufficio e formato VIES.",
     "primaryKeyword": "validatore partita iva",
     "canonical": "/validatore-partita-iva/"
   },

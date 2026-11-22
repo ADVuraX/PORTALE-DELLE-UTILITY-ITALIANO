@@ -4,8 +4,8 @@
   "tema": "casa",
   "updated": "2026-11",
   "seo": {
-    "title": "Rivalutazione ISTAT Affitto – Aggiornamento del Canone con l'Indice FOI",
-    "metaDescription": "Calcola l'aggiornamento ISTAT del canone d'affitto: variazione dell'indice FOI fra due mesi, al 75% o al 100%, con i coefficienti di raccordo fra le basi e l'ultimo indice pubblicato dall'ISTAT.",
+    "title": "Rivalutazione ISTAT Affitto – Aggiornamento del Canone (FOI)",
+    "metaDescription": "Aggiorna il canone d'affitto con l'indice ISTAT FOI fra due mesi, al 75% o al 100%, con i coefficienti di raccordo e l'ultimo indice pubblicato.",
     "primaryKeyword": "rivalutazione istat affitto",
     "canonical": "/rivalutazione-istat-affitto/"
   },

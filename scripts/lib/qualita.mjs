@@ -130,6 +130,10 @@ export function controllaQualita(configs, site, pages = []) {
     if (nSpieg < min) errors.push(`[${id}] spiegazione di ${nSpieg} parole (minimo ${min} per ${fiscale ? "i calcolatori fiscali" : "questo tipo di strumento"})`);
     if (nSpieg > max) warnings.push(`[${id}] spiegazione di ${nSpieg} parole (oltre ${max}: verificare che ogni paragrafo serva)`);
 
+    // Risultati di Google: oltre ~62 caratteri il titolo e oltre ~155 la descrizione vengono troncati.
+    if (cfg.seo.title.length > 62) warnings.push(`[${id}] seo.title di ${cfg.seo.title.length} caratteri (massimo 62, Google lo tronca)`);
+    if (cfg.seo.metaDescription.length > 155) warnings.push(`[${id}] seo.metaDescription di ${cfg.seo.metaDescription.length} caratteri (massimo 155)`);
+
     const g = gulpease(spiegazioneTesto(cfg.spiegazione));
     if (g < 40) warnings.push(`[${id}] spiegazione poco leggibile (Gulpease ${g.toFixed(0)} < 40)`);
 

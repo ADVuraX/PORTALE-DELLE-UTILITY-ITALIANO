@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Validatore IBAN – Verifica e Scomposizione in ABI, CAB e Conto</title>
-<meta name="description" content="Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto. Più la guida al codice BIC/SWIFT.">
+<meta name="description" content="Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto e la guida al codice BIC.">
 <link rel="canonical" href="https://utilityitalia.it/validatore-iban/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Utility Italia">
 <meta property="og:title" content="Validatore IBAN – Verifica e Scomposizione in ABI, CAB e Conto">
-<meta property="og:description" content="Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto. Più la guida al codice BIC/SWIFT.">
+<meta property="og:description" content="Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto e la guida al codice BIC.">
 <meta property="og:url" content="https://utilityitalia.it/validatore-iban/">
 <meta property="og:image" content="https://utilityitalia.it/assets/og/validatore-iban.png?v=ab658041">
 <meta property="og:image:type" content="image/png">
@@ -20,11 +20,13 @@
 <script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 window.__toggleTheme=function(){var d=document.documentElement,cur=d.getAttribute("data-theme"),sysDark=matchMedia("(prefers-color-scheme:dark)").matches,next=cur?(cur==="dark"?"light":"dark"):(sysDark?"light":"dark");d.setAttribute("data-theme",next);try{localStorage.setItem("theme",next);}catch(e){}var b=document.querySelector(".theme-toggle");if(b)b.setAttribute("aria-pressed",String(next==="dark"));};
 window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocationMessage==="function"){g.showRevocationMessage();return;}location.href="/cookie/";};</script>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="/favicon.svg?v=9ec594db" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/css/fonts.css?v=abc23a4b">
-<link rel="stylesheet" href="/assets/css/tokens.css?v=7e351b7d">
+<link rel="stylesheet" href="/assets/css/tokens.css?v=d1975108">
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{&quot;token&quot;:&quot;c6ec4052551d427f9912b010547e4aed&quot;}'></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Validatore IBAN – Verifica e Scomposizione in ABI, CAB e Conto","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://utilityitalia.it/validatore-iban/","description":"Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto. Più la guida al codice BIC/SWIFT.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Validatore IBAN – Verifica e Scomposizione in ABI, CAB e Conto","applicationCategory":"FinanceApplication","operatingSystem":"Web","url":"https://utilityitalia.it/validatore-iban/","description":"Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto e la guida al codice BIC.","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"dateModified":"2026-10-01"}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Come funziona il controllo mod-97 dell'IBAN?","acceptedAnswer":{"@type":"Answer","text":"Si spostano in fondo i primi quattro caratteri (paese e cifre di controllo), si trasformano le lettere in numeri da 10 (A) a 35 (Z) e si divide il numero ottenuto per 97. Se il resto è 1 l'IBAN supera il controllo; con qualsiasi altro resto c'è un errore. Una singola cifra sbagliata viene sempre intercettata."}},{"@type":"Question","name":"Cosa indicano ABI e CAB in un IBAN italiano?","acceptedAnswer":{"@type":"Answer","text":"L'ABI è il codice di cinque cifre che identifica la banca, il CAB quello di cinque cifre che identifica lo sportello. Nell'IBAN italiano stanno subito dopo la lettera di CIN, e prima dei dodici caratteri del numero di conto."}},{"@type":"Question","name":"Che differenza c'è fra CIN e cifre di controllo?","acceptedAnswer":{"@type":"Answer","text":"Le due cifre dopo IT sono il controllo internazionale dell'IBAN, verificato con il mod-97. Il CIN è la lettera che apre la parte nazionale ed è un controllo interno sulle coordinate bancarie italiane. Questo strumento verifica le cifre internazionali e mostra il CIN, senza ricalcolarlo."}},{"@type":"Question","name":"Un IBAN che supera il controllo è sicuro per un bonifico?","acceptedAnswer":{"@type":"Answer","text":"Dice solo che il codice è scritto correttamente. Non conferma che il conto esista né a chi appartenga: un IBAN corretto può appartenere a qualcun altro. Per sapere se nome e IBAN corrispondono c'è la verifica del beneficiario, che dal 9 ottobre 2025 la tua banca deve fare gratuitamente prima di ogni bonifico in euro."}},{"@type":"Question","name":"Quanti caratteri ha un IBAN italiano?","acceptedAnswer":{"@type":"Answer","text":"Sempre 27: IT, due cifre di controllo, una lettera di CIN, cinque cifre di ABI, cinque di CAB e dodici caratteri di conto. Anche San Marino usa 27 caratteri con la stessa struttura. Se ne conti di più o di meno, c'è un errore di trascrizione."}},{"@type":"Question","name":"Come si trova il codice BIC di un IBAN?","acceptedAnswer":{"@type":"Answer","text":"Non si calcola: l'IBAN contiene il codice ABI della banca ma non il BIC. Lo trovi nell'estratto conto, nell'app della banca o nella directory dei BIC pubblicata da SWIFT. Per i bonifici in euro nell'Unione europea, dal 2016 basta l'IBAN."}},{"@type":"Question","name":"Quanti caratteri ha un codice BIC?","acceptedAnswer":{"@type":"Answer","text":"8 oppure 11. I primi 8 identificano la banca: 4 caratteri per l'istituto, 2 lettere per il paese e 2 per la località. Gli ultimi 3, facoltativi, indicano una filiale o un ufficio specifico (standard ISO 9362)."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://utilityitalia.it/"},{"@type":"ListItem","position":2,"name":"Validatori","item":"https://utilityitalia.it/validatori/"},{"@type":"ListItem","position":3,"name":"Validatore di IBAN","item":"https://utilityitalia.it/validatore-iban/"}]}</script>
 </head>
@@ -137,6 +139,7 @@ window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocat
         <li><a class="rel" href="/convertitore-valuta/"><span class="re">Convertitori</span><span class="rn">Valuta</span></a></li>
         <li><a class="rel" href="/calcolatore-tfr/"><span class="re">Calcolatori</span><span class="rn">TFR</span></a></li>
       </ul>
+      <p class="rel-more"><span class="rm-h">Altri validatori</span> <a href="/codice-catastale/">Codice Catastale: Comune e Codice</a> · <a href="/validatore-partita-iva/">Partita IVA</a> · <a href="/validatori/">tutta l'area</a></p>
     </div>
   </section>
 <section class="section">

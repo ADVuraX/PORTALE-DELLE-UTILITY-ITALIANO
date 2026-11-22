@@ -4,8 +4,8 @@
   "tema": "documenti",
   "updated": "2026-11",
   "seo": {
-    "title": "Validatore Codice Fiscale – Verifica e Calcolo Carattere di Controllo",
-    "metaDescription": "Verifica se un codice fiscale è formalmente corretto: controlla struttura e carattere di controllo, decodifica sesso, data e luogo di nascita. Tutto nel browser, nessun dato inviato.",
+    "title": "Validatore Codice Fiscale – Verifica e Carattere di Controllo",
+    "metaDescription": "Verifica se un codice fiscale è corretto: struttura e carattere di controllo, con sesso, data e luogo di nascita decodificati. Nessun dato inviato.",
     "primaryKeyword": "validatore codice fiscale",
     "canonical": "/validatore-codice-fiscale/"
   },

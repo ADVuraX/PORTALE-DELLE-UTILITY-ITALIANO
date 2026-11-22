@@ -192,7 +192,9 @@ function head(site, { title, description, canonical, jsonLdBlocks = [], noindex 
 <script>(function(){try{var t=localStorage.getItem("theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();
 window.__toggleTheme=function(){var d=document.documentElement,cur=d.getAttribute("data-theme"),sysDark=matchMedia("(prefers-color-scheme:dark)").matches,next=cur?(cur==="dark"?"light":"dark"):(sysDark?"light":"dark");d.setAttribute("data-theme",next);try{localStorage.setItem("theme",next);}catch(e){}var b=document.querySelector(".theme-toggle");if(b)b.setAttribute("aria-pressed",String(next==="dark"));};
 window.__cookiePrefs=function(){var g=window.googlefc;if(g&&typeof g.showRevocationMessage==="function"){g.showRevocationMessage();return;}location.href="/cookie/";};</script>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="icon" href="${withV("/favicon.svg", ver)}" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="${withV("/assets/css/fonts.css", ver)}">
 <link rel="stylesheet" href="${withV("/assets/css/tokens.css", ver)}">
 ${terzeParti(site)}
@@ -532,6 +534,17 @@ export function renderToolPage(cfg, site, toolsBySlug, ver) {
     })
     .join("\n        ");
 
+  // Gli altri strumenti della stessa area, oltre ai collegati: più link interni
+  // verso ogni pagina, così Google le scopre e le scansiona più spesso.
+  const altri = [...toolsBySlug.values()]
+    .filter((t) => t.cluster === cfg.cluster && t.slug !== cfg.slug && !cfg.relatedTools.includes(t.slug))
+    .sort((a, b) => shortName(a).localeCompare(shortName(b), "it"));
+  const altriHtml = altri.length
+    ? `<p class="rel-more"><span class="rm-h">Altri ${esc(cluster.label.toLowerCase())}</span> ${altri
+        .map((t) => `<a href="/${esc(t.slug)}/">${esc(shortName(t))}</a>`)
+        .join(" · ")} · <a href="/${esc(cfg.cluster)}/">tutta l'area</a></p>`
+    : "";
+
   // Numerazione progressiva delle sezioni: dipende da quali blocchi esistono.
   let n = 0;
   const sections = [];
@@ -563,6 +576,7 @@ export function renderToolPage(cfg, site, toolsBySlug, ver) {
       <ul class="rel-list">
         ${related}
       </ul>
+      ${altriHtml}
     </div>
   </section>`);
   if (cfg.fonti && cfg.fonti.length) {

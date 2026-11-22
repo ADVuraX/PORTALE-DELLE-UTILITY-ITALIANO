@@ -25,7 +25,7 @@
   },
   "home": {
     "title": "Utility Italia — Calcolatori, convertitori e generatori gratuiti",
-    "metaDescription": "Strumenti gratuiti per calcoli fiscali, lavoro, misure e verifiche. Stipendio netto, TFR, convertitori di valuta e unità, validatore codice fiscale e IBAN. Senza registrazione.",
+    "metaDescription": "Strumenti gratuiti per fisco, lavoro, casa e misure: stipendio netto, NASpI, IRPEF, codice fiscale, IBAN, convertitori di valuta e di unità.",
     "eyebrow": "Indice degli strumenti",
     "h1": "Strumenti gratuiti per il quotidiano italiano",
     "intro": "Calcolatori fiscali, convertitori, generatori e validatori. Ogni strumento è una pagina a sé: calcolo immediato nel browser, contenuto di riferimento verificato, fonti ufficiali citate. Niente registrazione, niente dati inviati altrove."
@@ -37,7 +37,7 @@
       "hint": "Stipendio netto, tredicesima, IRPEF, IVA, TFR, forfettario, mutuo",
       "seo": {
         "title": "Calcolatori Fiscali e del Lavoro Online Gratuiti — 2026",
-        "metaDescription": "Calcolatori gratuiti per stipendio netto, tredicesima, IRPEF, scorporo IVA, TFR, partita IVA forfettaria e rata del mutuo. Regole 2026, conti passo per passo, fonti ufficiali.",
+        "metaDescription": "Calcolatori gratuiti con le regole 2026: stipendio netto, tredicesima, NASpI, IRPEF, IVA, TFR, forfettario, mutuo, interessi legali e affitto ISTAT.",
         "primaryKeyword": "calcolatori fiscali online"
       },
       "h1": "Calcolatori fiscali, del lavoro e del mutuo",
@@ -66,7 +66,7 @@
       "hint": "Valuta a tassi BCE e undici famiglie di unità",
       "seo": {
         "title": "Convertitori Online Gratuiti — Valuta e Unità di Misura",
-        "metaDescription": "Converti valute a tassi BCE aggiornati e unità di misura: lunghezza, peso, temperatura, area, volume, velocità, tempo, dati, pressione, energia. Istantaneo e gratuito.",
+        "metaDescription": "Converti valute ai tassi BCE e unità di misura: lunghezza, peso, temperatura, area, volume, velocità, tempo, dati, pressione ed energia.",
         "primaryKeyword": "convertitori online"
       },
       "h1": "Convertitori di valuta e unità di misura",
@@ -94,8 +94,8 @@
       "label": "Generatori",
       "hint": "Password, QR code, UUID, codice fiscale e IBAN",
       "seo": {
-        "title": "Generatori Online Gratuiti — Password, QR Code, UUID, Codice Fiscale e IBAN",
-        "metaDescription": "Genera password sicure, QR code in PNG e SVG, identificatori UUID v4 e calcola il codice fiscale dai dati anagrafici. Tutto nel browser, nessun dato inviato.",
+        "title": "Generatori – Password, QR Code, UUID, Codice Fiscale e IBAN",
+        "metaDescription": "Genera password sicure, QR code in PNG e SVG, UUID v4, il codice fiscale dai dati anagrafici e l'IBAN dalle coordinate bancarie, nel browser.",
         "primaryKeyword": "generatori online"
       },
       "h1": "Generatori sicuri, direttamente nel browser",
@@ -124,7 +124,7 @@
       "hint": "Codice fiscale, codice catastale, partita IVA e IBAN",
       "seo": {
         "title": "Validatori Online — Codice Fiscale, Partita IVA e IBAN Gratis",
-        "metaDescription": "Verifica codice fiscale, partita IVA e IBAN con gli algoritmi di controllo ufficiali. Decodifica data e luogo di nascita, matricola e ufficio, ABI, CAB e numero di conto.",
+        "metaDescription": "Verifica codice fiscale, partita IVA e IBAN con gli algoritmi di controllo ufficiali e cerca i codici catastali di comuni e Stati esteri.",
         "primaryKeyword": "validatori online"
       },
       "h1": "Validatori di codice fiscale, partita IVA e IBAN",

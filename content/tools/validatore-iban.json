@@ -5,7 +5,7 @@
   "updated": "2026-10",
   "seo": {
     "title": "Validatore IBAN – Verifica e Scomposizione in ABI, CAB e Conto",
-    "metaDescription": "Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto. Più la guida al codice BIC/SWIFT.",
+    "metaDescription": "Verifica se un IBAN è corretto: lunghezza per paese e checksum mod-97 (ISO 7064), con decodifica di CIN, ABI, CAB e conto e la guida al codice BIC.",
     "primaryKeyword": "validatore iban",
     "canonical": "/validatore-iban/"
   },
