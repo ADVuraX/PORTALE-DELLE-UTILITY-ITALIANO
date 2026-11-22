@@ -178,6 +178,8 @@
           prevPrimary = pv;
         } else {
           primaryEl.textContent = format(pv, fmt);
+          // Un risultato testuale fatto di sole cifre (es. un conteggio) torna alla misura grande.
+          if (fmt === "text") primaryEl.classList.toggle("is-short", /^[0-9.,]{1,8}$/.test(primaryEl.textContent));
           prevPrimary = typeof pv === "number" ? pv : null;
         }
       }

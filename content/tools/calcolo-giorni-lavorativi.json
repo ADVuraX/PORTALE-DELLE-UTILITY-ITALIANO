@@ -1,0 +1,437 @@
+{
+  "slug": "calcolo-giorni-lavorativi",
+  "cluster": "calcolatori",
+  "tema": "lavoro",
+  "updated": "2026-11",
+  "seo": {
+    "title": "Calcolo Giorni Lavorativi – Tra Due Date, con le Festività",
+    "metaDescription": "Conta i giorni lavorativi fra due date o trova la scadenza dopo N giorni lavorativi, con festività nazionali, Pasquetta, 4 ottobre e festa del patrono.",
+    "primaryKeyword": "calcolo giorni lavorativi",
+    "canonical": "/calcolo-giorni-lavorativi/"
+  },
+  "h1": "Calcolo dei Giorni Lavorativi",
+  "intro": "Scegli se contare i giorni lavorativi fra due date o trovare la data che si raggiunge dopo un certo numero di giorni lavorativi, per esempio per una scadenza. Il calcolatore toglie sabati e domeniche, le festività nazionali previste dalla legge, compresi la Pasquetta e il 4 ottobre che è tornato festivo dal 2026, e se vuoi anche la festa del patrono del tuo comune. Ti mostra le festività che cadono nel periodo, quante finiscono di sabato o di domenica e le ore lavorative corrispondenti a 8 ore al giorno. Funziona per gli anni dal 2001 al 2100.",
+  "tool": {
+    "logicId": "giorni-lavorativi-v1",
+    "script": "giorni-lavorativi.js",
+    "data": [
+      "festivita.js"
+    ],
+    "cardNote": "Festività 2026",
+    "inputs": [
+      {
+        "id": "modo",
+        "label": "Cosa vuoi calcolare",
+        "type": "radio",
+        "options": [
+          "conta",
+          "aggiungi"
+        ],
+        "optionLabels": {
+          "conta": "Giorni fra due date",
+          "aggiungi": "Data dopo N giorni"
+        },
+        "default": "conta"
+      },
+      {
+        "id": "dal",
+        "label": "Dal giorno",
+        "type": "date",
+        "min": "2001-01-01",
+        "max": "2100-12-31",
+        "default": "2026-12-01",
+        "hint": "per una scadenza: il giorno da cui parte il termine"
+      },
+      {
+        "id": "al",
+        "label": "Al giorno (compreso)",
+        "type": "date",
+        "min": "2001-01-01",
+        "max": "2100-12-31",
+        "default": "2026-12-31",
+        "showIf": {
+          "input": "modo",
+          "equals": "conta"
+        }
+      },
+      {
+        "id": "giorni",
+        "label": "Giorni lavorativi da aggiungere",
+        "type": "number",
+        "min": 1,
+        "max": 3000,
+        "step": 1,
+        "suffix": "giorni",
+        "default": 10,
+        "hint": "si contano dal giorno dopo la data iniziale",
+        "showIf": {
+          "input": "modo",
+          "equals": "aggiungi"
+        }
+      },
+      {
+        "id": "sabato",
+        "label": "Il sabato è un giorno lavorativo",
+        "type": "checkbox",
+        "default": false
+      },
+      {
+        "id": "patrono",
+        "label": "Escludi anche la festa del patrono",
+        "type": "checkbox",
+        "default": false
+      },
+      {
+        "type": "group",
+        "legend": "Festa del patrono",
+        "showIf": {
+          "input": "patrono",
+          "equals": true
+        },
+        "inputs": [
+          {
+            "id": "patronoGiorno",
+            "label": "Giorno",
+            "type": "number",
+            "min": 1,
+            "max": 31,
+            "step": 1,
+            "default": 29
+          },
+          {
+            "id": "patronoMese",
+            "label": "Mese",
+            "type": "select",
+            "options": [
+              1,
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ],
+            "optionLabels": {
+              "1": "Gennaio",
+              "2": "Febbraio",
+              "3": "Marzo",
+              "4": "Aprile",
+              "5": "Maggio",
+              "6": "Giugno",
+              "7": "Luglio",
+              "8": "Agosto",
+              "9": "Settembre",
+              "10": "Ottobre",
+              "11": "Novembre",
+              "12": "Dicembre"
+            },
+            "default": 6
+          }
+        ]
+      }
+    ],
+    "outputPrimary": {
+      "id": "risultato",
+      "label": "Giorni lavorativi",
+      "format": "text"
+    },
+    "outputSecondary": [
+      {
+        "id": "calendario",
+        "label": "Giorni di calendario",
+        "format": "text"
+      },
+      {
+        "id": "weekend",
+        "label": "Giorni di riposo settimanale",
+        "format": "text"
+      },
+      {
+        "id": "festivi",
+        "label": "Festività tolte",
+        "format": "text"
+      },
+      {
+        "id": "ore",
+        "label": "Ore lavorative a 8 ore al giorno",
+        "format": "number"
+      },
+      {
+        "id": "elenco",
+        "label": "Festività nel periodo",
+        "format": "text",
+        "larga": true
+      }
+    ]
+  },
+  "spiegazione": {
+    "titolo": "Quali giorni sono festivi in Italia e come si contano i lavorativi",
+    "corpo": [
+      "Un giorno lavorativo, nel senso più comune, è un giorno dal lunedì al venerdì che non sia una festività. Le festività valide in tutta Italia le stabilisce l'articolo 2 della legge 260 del 1949, modificato più volte: oltre alle domeniche, sono festivi il 1° gennaio, il 6 gennaio, il lunedì dopo Pasqua, il 25 aprile, il 1° maggio, il 2 giugno, il 15 agosto, il 4 ottobre, il 1° novembre, l'8 dicembre, il 25 e il 26 dicembre. Il calcolatore le toglie dal conteggio insieme ai sabati, a meno che tu non indichi che il sabato per te è lavorativo."
+    ],
+    "sezioni": [
+      {
+        "titolo": "Le festività nazionali nel 2026 e nel 2027",
+        "paragrafi": [
+          "Le date fisse cadono ogni anno in un giorno della settimana diverso, la Pasquetta cambia data con la Pasqua. Ecco dove cadono nei prossimi due anni: una festività di sabato o di domenica non toglie giorni lavorativi in più, perché quel giorno era già di riposo."
+        ],
+        "tabella": {
+          "intestazioni": [
+            "Festività",
+            "Data",
+            "2026",
+            "2027"
+          ],
+          "righe": [
+            [
+              "Capodanno",
+              "1° gennaio",
+              "giovedì",
+              "venerdì"
+            ],
+            [
+              "Epifania",
+              "6 gennaio",
+              "martedì",
+              "mercoledì"
+            ],
+            [
+              "Lunedì dopo Pasqua",
+              "varia",
+              "6 aprile",
+              "29 marzo"
+            ],
+            [
+              "Festa della Liberazione",
+              "25 aprile",
+              "sabato",
+              "domenica"
+            ],
+            [
+              "Festa del lavoro",
+              "1° maggio",
+              "venerdì",
+              "sabato"
+            ],
+            [
+              "Festa della Repubblica",
+              "2 giugno",
+              "martedì",
+              "mercoledì"
+            ],
+            [
+              "Assunzione (Ferragosto)",
+              "15 agosto",
+              "sabato",
+              "domenica"
+            ],
+            [
+              "San Francesco d'Assisi",
+              "4 ottobre",
+              "domenica",
+              "lunedì"
+            ],
+            [
+              "Ognissanti",
+              "1° novembre",
+              "domenica",
+              "lunedì"
+            ],
+            [
+              "Immacolata Concezione",
+              "8 dicembre",
+              "martedì",
+              "mercoledì"
+            ],
+            [
+              "Natale",
+              "25 dicembre",
+              "venerdì",
+              "sabato"
+            ],
+            [
+              "Santo Stefano",
+              "26 dicembre",
+              "sabato",
+              "domenica"
+            ]
+          ]
+        }
+      },
+      {
+        "titolo": "Il 4 ottobre, la festa che torna",
+        "paragrafi": [
+          "La legge 151 dell'8 ottobre 2025 ha istituito la festa nazionale di San Francesco d'Assisi, patrono d'Italia, e l'ha aggiunta ai giorni festivi della legge 260 del 1949. Le sue disposizioni sono in vigore dal 1° gennaio 2026, quindi il calcolatore considera festivo il 4 ottobre solo da quell'anno. Nel 2026 cade di domenica e non cambia il conto; nel 2027 cade di lunedì e toglie un giorno lavorativo."
+        ]
+      },
+      {
+        "titolo": "Le feste che non lo sono più",
+        "paragrafi": [
+          "L'elenco della legge 260 che si legge su Normattiva contiene ancora San Giuseppe, l'Ascensione, il Corpus Domini, i Santi Pietro e Paolo e il 4 novembre. Non sono più festivi: la legge 54 del 1977 ha stabilito che l'Epifania, San Giuseppe, l'Ascensione, il Corpus Domini e i Santi Pietro e Paolo cessano di essere festivi agli effetti civili, e ha spostato le celebrazioni del 2 giugno e del 4 novembre alla prima domenica del mese.",
+          "Due di quelle feste sono poi tornate. L'Epifania è di nuovo festiva con il decreto del Presidente della Repubblica 792 del 1985, che riconosce come giorni festivi alcune festività religiose in attuazione dell'accordo del 1984 con la Santa Sede. Il 2 giugno è tornato festivo dal 2001 con la legge 336 del 2000. Il 4 novembre invece resta un giorno feriale."
+        ]
+      },
+      {
+        "titolo": "La festa del patrono",
+        "paragrafi": [
+          "La festa del santo patrono di un comune è una ricorrenza locale e non compare nell'elenco nazionale. Il decreto 792 del 1985 ne nomina una sola, il 29 giugno, festa dei Santi Pietro e Paolo, per il comune di Roma. Se nel tuo comune o nel tuo contratto la festa del patrono è un giorno di riposo, spunta la casella e indicane la data: il calcolatore la toglie solo se cade in un giorno lavorativo, senza contarla due volte quando coincide con una domenica o con un'altra festa."
+        ]
+      },
+      {
+        "titolo": "Come conta il calcolatore",
+        "paragrafi": [
+          "Nel modo «giorni fra due date» conta tutti i giorni dal primo all'ultimo, estremi compresi: dal 1° al 31 dicembre 2026 i giorni di calendario sono 31, di cui 8 sabati e domeniche e due festività in giorni feriali, l'Immacolata di martedì e Natale di venerdì; Santo Stefano cade di sabato. Restano 21 giorni lavorativi.",
+          "Nel modo «data dopo N giorni» parte dal giorno successivo alla data iniziale e si ferma al giorno in cui raggiunge il numero indicato. È la stessa regola che il codice civile usa per i termini a giorni: il giorno in cui il termine comincia non si conta (art. 2963, richiamato per le obbligazioni dall'art. 1187). Quei termini però si contano sul calendario comune, festivi compresi; se un contratto, un regolamento o una legge prevedono giorni lavorativi o un altro modo di contare, vale la loro regola. La data di Pasqua, e quindi della Pasquetta, viene calcolata con l'algoritmo del calendario gregoriano."
+        ]
+      },
+      {
+        "titolo": "Le ore lavorative",
+        "paragrafi": [
+          "Il decreto legislativo 66 del 2003 fissa l'orario normale di lavoro in 40 ore settimanali, che su cinque giorni fanno 8 ore al giorno: per questo il calcolatore moltiplica i giorni lavorativi per 8. I contratti collettivi possono prevedere un orario più breve; con il sabato lavorativo le ore non vengono calcolate, perché la distribuzione dell'orario sui sei giorni cambia da contratto a contratto. Se ti interessano gli importi, per lo stipendio di un mese c'è il [calcolatore dello stipendio netto](/calcolatore-stipendio-netto/)."
+        ]
+      }
+    ]
+  },
+  "esempi": [
+    {
+      "titolo": "Dicembre 2026, dal lunedì al venerdì",
+      "risultatoAtteso": "21 giorni lavorativi su 31 · tolte l'Immacolata e Natale",
+      "verifica": {
+        "input": {
+          "modo": "conta",
+          "dal": "2026-12-01",
+          "al": "2026-12-31",
+          "sabato": false
+        },
+        "campo": "lavorativi",
+        "atteso": 21,
+        "tolleranza": 0
+      }
+    },
+    {
+      "titolo": "Tutto il 2026",
+      "risultatoAtteso": "254 giorni lavorativi · 2.032 ore a 8 ore al giorno",
+      "verifica": {
+        "input": {
+          "modo": "conta",
+          "dal": "2026-01-01",
+          "al": "2026-12-31",
+          "sabato": false
+        },
+        "campo": "lavorativi",
+        "atteso": 254,
+        "tolleranza": 0
+      }
+    },
+    {
+      "titolo": "Scadenza a 10 giorni lavorativi dal 18 dicembre 2026",
+      "risultatoAtteso": "martedì 5 gennaio 2027 (saltando Natale e Capodanno)",
+      "verifica": {
+        "input": {
+          "modo": "aggiungi",
+          "dal": "2026-12-18",
+          "giorni": 10,
+          "sabato": false
+        },
+        "campo": "risultato",
+        "testo": "martedì 5 gennaio 2027"
+      }
+    },
+    {
+      "titolo": "Giugno 2026 a Roma, con la festa del patrono il 29",
+      "risultatoAtteso": "20 giorni lavorativi · tolti il 2 giugno e il 29 giugno",
+      "verifica": {
+        "input": {
+          "modo": "conta",
+          "dal": "2026-06-01",
+          "al": "2026-06-30",
+          "sabato": false,
+          "patrono": true,
+          "patronoGiorno": 29,
+          "patronoMese": 6
+        },
+        "campo": "lavorativi",
+        "atteso": 20,
+        "tolleranza": 0
+      }
+    }
+  ],
+  "faq": [
+    {
+      "domanda": "Quanti giorni lavorativi ci sono nel 2026?",
+      "risposta": "254, contando dal lunedì al venerdì e togliendo le festività nazionali che cadono in un giorno feriale: sono sette nel 2026. A 8 ore al giorno fanno 2.032 ore. Anche il 2027 ha 254 giorni lavorativi."
+    },
+    {
+      "domanda": "Il 4 ottobre è festivo?",
+      "risposta": "Sì, dal 2026: la legge 151 del 2025 ha istituito la festa nazionale di San Francesco d'Assisi e l'ha aggiunta ai giorni festivi. Nel 2026 il 4 ottobre cade di domenica, nel 2027 di lunedì."
+    },
+    {
+      "domanda": "Il lunedì di Pasquetta è un giorno festivo?",
+      "risposta": "Sì. La legge 260 del 1949 include fra i giorni festivi «il giorno di lunedì dopo Pasqua». La data cambia ogni anno: nel 2026 è il 6 aprile, nel 2027 il 29 marzo."
+    },
+    {
+      "domanda": "Il 4 novembre è festivo?",
+      "risposta": "No. La legge 54 del 1977 ha spostato la celebrazione della festa dell'Unità nazionale alla prima domenica di novembre e il 4 novembre non è più un giorno festivo."
+    },
+    {
+      "domanda": "Il sabato conta come giorno lavorativo?",
+      "risposta": "Dipende dall'orario di lavoro: per chi lavora dal lunedì al venerdì il sabato è un giorno di riposo, per chi lavora su sei giorni no. Il calcolatore esclude i sabati, a meno che tu non spunti la casella del sabato lavorativo."
+    },
+    {
+      "domanda": "Come si contano 10 giorni lavorativi per una scadenza?",
+      "risposta": "Il modo «data dopo N giorni» parte dal giorno dopo la data iniziale, come prevede il codice civile per i termini (art. 2963), e conta solo i giorni lavorativi, saltando weekend e festività. Se il contratto o la norma che fissa il termine dicono altro, vale la loro regola."
+    }
+  ],
+  "relatedTools": [
+    "calcolatore-stipendio-netto",
+    "calcolatore-tredicesima",
+    "calcolo-interessi-legali"
+  ],
+  "disclaimer": "<strong>Conteggio dei giorni lavorativi con le festività nazionali</strong> (L. 260/1949 art. 2 e successive modifiche) per gli anni dal 2001 al 2100. <strong>Non</strong> considera ferie, chiusure aziendali, festività locali diverse dal patrono indicato né regole speciali per il calcolo dei termini previste da contratti o norme specifiche.",
+  "fonti": [
+    {
+      "titolo": "Legge 27 maggio 1949, n. 260, art. 2 — giorni festivi",
+      "dettaglio": "Domeniche, 1° gennaio, lunedì dopo Pasqua, 25 aprile, 1° maggio, Assunzione, 4 ottobre (dal 2026), Ognissanti, Immacolata, Natale, 26 dicembre",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1949-05-27;260~art2"
+    },
+    {
+      "titolo": "Legge 8 ottobre 2025, n. 151 — festa nazionale di San Francesco d'Assisi",
+      "dettaglio": "Art. 1 c. 2: il 4 ottobre fra i giorni festivi; art. 3 c. 3: in vigore dal 1° gennaio 2026",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2025-10-08;151"
+    },
+    {
+      "titolo": "Legge 5 marzo 1977, n. 54, art. 1",
+      "dettaglio": "Non più festivi agli effetti civili Epifania, San Giuseppe, Ascensione, Corpus Domini, Santi Pietro e Paolo; 2 giugno e 4 novembre alla prima domenica del mese",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1977-03-05;54~art1"
+    },
+    {
+      "titolo": "D.P.R. 28 dicembre 1985, n. 792, art. 1",
+      "dettaglio": "Festività religiose con effetti civili: domeniche, 1° e 6 gennaio, 15 agosto, 1° novembre, 8 e 25 dicembre; 29 giugno per il comune di Roma",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:presidente.repubblica:decreto:1985-12-28;792~art1"
+    },
+    {
+      "titolo": "Legge 20 novembre 2000, n. 336, art. 1",
+      "dettaglio": "Dal 2001 il 2 giugno è di nuovo giorno festivo",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:2000-11-20;336~art1"
+    },
+    {
+      "titolo": "D.Lgs. 8 aprile 2003, n. 66, art. 3 — orario normale di lavoro",
+      "dettaglio": "40 ore settimanali; i contratti collettivi possono stabilire una durata minore",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2003-04-08;66~art3"
+    },
+    {
+      "titolo": "Codice civile, artt. 2963 e 1187 — computo dei termini",
+      "dettaglio": "Il giorno iniziale non si computa; il termine che scade in giorno festivo è prorogato al giorno seguente non festivo; per le obbligazioni salvo usi o patti diversi",
+      "url": "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262:2~art2963"
+    }
+  ],
+  "jsonLd": {
+    "type": "SoftwareApplication",
+    "applicationCategory": "BusinessApplication"
+  }
+}

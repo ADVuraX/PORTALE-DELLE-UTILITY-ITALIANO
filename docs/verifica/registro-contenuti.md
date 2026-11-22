@@ -42,6 +42,26 @@ istituzionali, con le fonti. Stato: **V** verificato · **C** corretto · **I** 
 | Formula "1 settimane", "1 anni" | — | **C** · singolare corretto |
 | BCE: tassi stabiliti ~14:10, pubblicati ~16:00 CET, scopo informativo, rublo sospeso dal 2/3/2022 | [BCE](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) | V |
 | Il convertitore valuta usa anche open.er-api.com come riserva; RUB/AED/SAR non BCE | codice `valute-live.js` | V · **C** (la scheda diceva "Tassi BCE live") |
+| Tabelle di conversione (22/11/2026): righe calcolate in build da `convertitore-unita.js`, unità controllate contro le opzioni della pagina | `scripts/lib/tabelle.mjs`; test `tabelle.test.mjs` sulle definizioni NIST | V |
+| Risultato «1 settimane», «1 giorni» nel convertitore quando il numero mostrato è 1 | — | **C** · singolare anche nel risultato e nelle tabelle |
+
+## Giorni lavorativi (`giorni-lavorativi.js`, dati in `festivita.js`)
+
+Letti su Normattiva il 22/11/2026.
+
+| Affermazione | Fonte | Stato |
+|---|---|---|
+| Festivi: domeniche, 1/1, lunedì dopo Pasqua, 25/4, 1/5, Assunzione, Ognissanti, Immacolata, Natale, 26/12 | L. 260/1949 art. 2 | V |
+| 4 ottobre festa nazionale di San Francesco d'Assisi, fra i giorni festivi; legge in vigore dal 1/1/2026 | L. 151/2025 art. 1 c. 2, art. 3 c. 3 | V · test |
+| Non più festivi agli effetti civili Epifania, San Giuseppe, Ascensione, Corpus Domini, SS. Pietro e Paolo; 2 giugno e 4 novembre alla prima domenica | L. 54/1977 art. 1 | V |
+| Epifania di nuovo festiva; 29 giugno solo per il comune di Roma | D.P.R. 792/1985 art. 1 | V |
+| 2 giugno di nuovo festivo dal 2001 | L. 336/2000 art. 1 | V |
+| Normattiva mostra ancora nell'art. 2 L. 260/1949 le feste abolite nel 1977 (la L. 54/1977 non modifica il testo) | elenco «aggiornamenti all'articolo»: solo L. 151/2025 | V · spiegato in pagina |
+| Orario normale 40 ore settimanali → 8 al giorno su cinque giorni | D.Lgs. 66/2003 art. 3 | V |
+| Termini: giorno iniziale escluso; scadenza festiva prorogata (obbligazioni, salvo usi o patti) | c.c. artt. 2963 e 1187 | V |
+| Pasqua: algoritmo gregoriano «anonimo», uguale a quello di Oudin per gli anni 1583–4099 | `tests/giorni.test.mjs` | V |
+| Riferimento indipendente: 3.000 intervalli 2001–2100, con sabato e patrono casuali; tabella 2026–2027 in pagina ricalcolata | `tests/giorni.test.mjs` | V |
+| Copertura 2001–2100 (prima del 2001 il 2 giugno non era festivo) | — | I · dichiarata |
 
 ## Validatori
 
