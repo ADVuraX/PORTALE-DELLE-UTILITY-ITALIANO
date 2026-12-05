@@ -182,6 +182,8 @@ Letti il 16/11/2026: Normattiva (D.Lgs. 22/2015 artt. 3–6) e circolari INPS in
 | N14 | Modalità «RAL»: RAL / 52 × 4,33 coincide con N03 se la retribuzione è costante | algebra | V |
 | N15 | Riferimento indipendente: importo dall'art. 4 e totale giorno per giorno su oltre 3.000 casi | `tests/fiscale.test.mjs` | V |
 | N16 | Fuori perimetro: IRPEF, riduzioni per lavoro durante la NASpI, anticipazione, frontalieri, NASpI iniziate prima del 2026, DIS-COLL | — | I · perimetro dichiarato |
+| N17 | Somma non imponibile L. 207/2024 c. 4 (7,1/5,3/4,8% con reddito ≤ 20.000 €) pagata anche sulla NASpI da novembre 2026, arretrati dal 1/1/2026; esclusa DIS-COLL (letto il 05/12/2026) | INPS messaggio 3649 del 10/11/2026 | V · non calcolata, citata in pagina |
+| N18 | Anticipazione NASpI in due rate (70% + 30%) per le domande dal 1/1/2026, legge di bilancio 2026 | INPS, notizia 8/4/2026 (messaggio 1215 del 7/4/2026) | V · **C** (la pagina diceva «in un'unica soluzione») |
 
 ## Rivalutazione ISTAT dell'affitto (`rivalutazione-istat.js`, dati in `istat-foi.js`)
 
