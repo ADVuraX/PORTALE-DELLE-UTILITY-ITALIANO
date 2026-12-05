@@ -43,9 +43,15 @@ const testoPagina = (await r.text())
   .replace(/&nbsp;/g, " ")
   .replace(/\s+/g, " ");
 
-const periodo = testoPagina.match(/Periodo di riferimento:\s*([A-Za-z]+)\s+(\d{4})/i);
-const valore = testoPagina.match(/Indice generale FOI \(base di riferimento (\d{4})=100\)\s*\*?\s*(\d{2,3},\d)/i);
-if (!periodo || !valore) throw new Error("Pagina ISTAT cambiata: mese o indice non trovati. Controllare a mano " + PAGINA);
+// Mese e indice si leggono insieme, dal riquadro dell'indice: la pagina ha anche un
+// «Periodo di riferimento» nei metadati che può restare indietro di un mese
+// (5/12/2026: metadati «Settembre», riquadro «OTTOBRE 2026 … 105,4»).
+const riquadro = testoPagina.match(
+  /Periodo di riferimento:\s*([A-Za-z]+)\s+(\d{4})\s*\(aggiornamento mensile\)\s*Indice generale FOI \(base di riferimento (\d{4})=100\)\s*\*?\s*(\d{2,3},\d)/i
+);
+if (!riquadro) throw new Error("Pagina ISTAT cambiata: riquadro con mese e indice non trovato. Controllare a mano " + PAGINA);
+const periodo = [null, riquadro[1], riquadro[2]];
+const valore = [null, riquadro[3], riquadro[4]];
 
 const m = MESI.indexOf(periodo[1].toLowerCase()) + 1;
 if (!m) throw new Error("Mese non riconosciuto: " + periodo[1]);
